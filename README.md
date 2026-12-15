@@ -9,7 +9,7 @@
 
 ## Tech stack
 
-- [FLUX](https://blackforestlabs.ai/) through [Together AI](https://togetherai.link/?utm_source=logocreator&utm_medium=referral&utm_campaign=example-app) by default, with optional [Atlas Cloud](https://www.atlascloud.ai/) server-backed generation; edits use Together AI
+- [FLUX](https://blackforestlabs.ai/) through [Together AI](https://togetherai.link/?utm_source=logocreator&utm_medium=referral&utm_campaign=example-app) by default, with optional [Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=logocreator) server-backed generation; edits use Together AI
 - [Next.js](https://nextjs.org/) (App Router) with TypeScript for the app framework
 - [Radix](https://www.radix-ui.com/) primitives and [Tailwind](https://tailwindcss.com/) for the UI
 - [Upstash Redis](https://upstash.com/) for optional rate limiting and [Clerk](https://clerk.com/) for optional auth
